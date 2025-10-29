@@ -1,0 +1,23 @@
+version: '3.8'
+
+services:
+  postgres:
+    image: postgres:15
+    container_name: main-service-db
+    environment:
+      POSTGRES_DB: main_service
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: password
+    ports:
+      - "5432:5432"
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+    networks:
+      - main-service-network
+
+volumes:
+  postgres_data:
+
+networks:
+  main-service-network:
+    driver: bridge

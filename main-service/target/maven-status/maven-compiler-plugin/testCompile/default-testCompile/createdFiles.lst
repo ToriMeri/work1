@@ -1,0 +1,6 @@
+com\example\mainservice\controller\ChapterControllerTest.class
+com\example\mainservice\controller\CourseControllerTest.class
+com\example\mainservice\service\ChapterServiceTest.class
+com\example\mainservice\controller\LessonControllerTest.class
+com\example\mainservice\service\CourseServiceTest.class
+com\example\mainservice\service\LessonServiceTest.class

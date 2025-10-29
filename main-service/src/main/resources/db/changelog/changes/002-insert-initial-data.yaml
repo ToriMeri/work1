@@ -1,0 +1,170 @@
+databaseChangeLog:
+  - changeSet:
+      id: 002-insert-initial-courses
+      author: developer
+      changes:
+        - insert:
+            tableName: courses
+            columns:
+              - column:
+                  name: title
+                  value: "Spring Boot Fundamentals"
+              - column:
+                  name: description
+                  value: "Learn Spring Boot from scratch with practical examples and best practices"
+
+        - insert:
+            tableName: courses
+            columns:
+              - column:
+                  name: title
+                  value: "Advanced Java Programming"
+              - column:
+                  name: description
+                  value: "Deep dive into Java advanced topics and enterprise patterns"
+
+        - insert:
+            tableName: courses
+            columns:
+              - column:
+                  name: title
+                  value: "Database Design and Optimization"
+              - column:
+                  name: description
+                  value: "Master database design principles and performance optimization techniques"
+
+  - changeSet:
+      id: 002-insert-initial-chapters
+      author: developer
+      changes:
+        - insert:
+            tableName: chapters
+            columns:
+              - column:
+                  name: title
+                  value: "Introduction to Spring Boot"
+              - column:
+                  name: content
+                  value: "This chapter covers Spring Boot basics, setup, and configuration"
+              - column:
+                  name: course_id
+                  value: 1
+              - column:
+                  name: order_index
+                  value: 1
+
+        - insert:
+            tableName: chapters
+            columns:
+              - column:
+                  name: title
+                  value: "Spring Boot Data JPA"
+              - column:
+                  name: content
+                  value: "This chapter covers database integration with Spring Data JPA"
+              - column:
+                  name: course_id
+                  value: 1
+              - column:
+                  name: order_index
+                  value: 2
+
+        - insert:
+            tableName: chapters
+            columns:
+              - column:
+                  name: title
+                  value: "Spring Boot Web"
+              - column:
+                  name: content
+                  value: "This chapter covers building REST APIs with Spring Boot"
+              - column:
+                  name: course_id
+                  value: 1
+              - column:
+                  name: order_index
+                  value: 3
+
+        - insert:
+            tableName: chapters
+            columns:
+              - column:
+                  name: title
+                  value: "Java Collections Framework"
+              - column:
+                  name: content
+                  value: "Advanced topics in Java Collections and Stream API"
+              - column:
+                  name: course_id
+                  value: 2
+              - column:
+                  name: order_index
+                  value: 1
+
+  - changeSet:
+      id: 002-insert-initial-lessons
+      author: developer
+      changes:
+        - insert:
+            tableName: lessons
+            columns:
+              - column:
+                  name: title
+                  value: "What is Spring Boot?"
+              - column:
+                  name: content
+                  value: "Introduction to Spring Boot and its advantages over traditional Spring framework"
+              - column:
+                  name: chapter_id
+                  value: 1
+              - column:
+                  name: order_index
+                  value: 1
+
+        - insert:
+            tableName: lessons
+            columns:
+              - column:
+                  name: title
+                  value: "Setting up Spring Boot Project"
+              - column:
+                  name: content
+                  value: "Step-by-step guide to create your first Spring Boot application"
+              - column:
+                  name: chapter_id
+                  value: 1
+              - column:
+                  name: order_index
+                  value: 2
+
+        - insert:
+            tableName: lessons
+            columns:
+              - column:
+                  name: title
+                  value: "Spring Boot Auto-configuration"
+              - column:
+                  name: content
+                  value: "Understanding Spring Boot's auto-configuration mechanism"
+              - column:
+                  name: chapter_id
+                  value: 1
+              - column:
+                  name: order_index
+                  value: 3
+
+        - insert:
+            tableName: lessons
+            columns:
+              - column:
+                  name: title
+                  value: "Introduction to Spring Data JPA"
+              - column:
+                  name: content
+                  value: "Overview of Spring Data JPA and repository pattern"
+              - column:
+                  name: chapter_id
+                  value: 2
+              - column:
+                  name: order_index
+                  value: 1
